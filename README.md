@@ -10,7 +10,9 @@ You're a paper plane loose in a house. You can only steer left and right, and yo
 
 ## Play
 
-1. Download [`Updraft.html`](Updraft.html). On its page, click the download button (↓) at the top right.
+**[▶ Play in your browser](https://kybamboo.github.io/Updraft/)**, or play offline:
+
+1. Download [`index.html`](index.html). On its page, click the download button (↓) at the top right. Rename it if you like, for example to `Updraft.html`.
 2. Open the file in any browser: Chrome, Edge, Firefox or Safari, on a computer or a phone.
 
 There's nothing to install, and it works offline. On a phone, turn it sideways.
